@@ -243,12 +243,11 @@ app_license = "mit"
 # }
 
 
-fixtures =   [ {"dt":"Department","filters":
-                    {"department_name":
-                        ["in",
-                            [
-                                "Project"
-                            ]
-                        ]
-                    }
-                }]
+fixtures = [
+    {
+        "dt": "Department",
+        "filters": {
+            "department_name": ["in", ["Project"]]
+        }
+    }
+]
