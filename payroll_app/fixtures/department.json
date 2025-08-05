@@ -1,0 +1,19 @@
+[
+ {
+  "company": "SolarEra (Demo)",
+  "department_name": "Project",
+  "disabled": 0,
+  "docstatus": 0,
+  "doctype": "Department",
+  "expense_approvers": [],
+  "is_group": 0,
+  "leave_approvers": [],
+  "leave_block_list": null,
+  "modified": "2025-08-05 12:41:27.608479",
+  "name": "Project - SED",
+  "old_parent": "All Departments",
+  "parent_department": "All Departments",
+  "payroll_cost_center": null,
+  "shift_request_approver": []
+ }
+]
