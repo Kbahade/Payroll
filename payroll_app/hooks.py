@@ -249,5 +249,13 @@ fixtures = [
         "filters": {
             "department_name": ["in", ["Project"]]
         }
+    },
+    {
+        "dt": "Salary Component",
+        "filters": {
+            "salary_component": ["in", ["Special Allowance","Conveyance Allowance"]]
+        }
     }
 ]
+
+
